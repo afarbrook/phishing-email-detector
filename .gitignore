@@ -1,0 +1,12 @@
+# Data & models
+data/
+models/
+*.csv
+*.pkl
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
